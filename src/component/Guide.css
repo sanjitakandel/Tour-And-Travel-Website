@@ -1,0 +1,96 @@
+
+h1 {
+  font-family: "Outfit", sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  color: #e6d9d9;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-family: "Outfit", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #c7b7b7;
+  text-align: center;
+  line-height: 1.6;
+  margin: 10px auto;
+  max-width: 900px;
+  padding: 0 15px;
+}
+
+h3 {
+  font-family: "Outfit", sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  color: #d5cece;
+  text-align: justify;
+  line-height: 1.8;
+  margin: 25px auto;
+  max-width: 950px;
+  padding: 0 20px;
+}
+
+
+.guideContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin: 40px auto;
+  padding: 0;
+  list-style: none;
+  max-width: 1100px;
+}
+
+
+.guide-info {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 15px;
+}
+
+.guide-info:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.guide-info img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.guide-info p {
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #333;
+  text-align: center;
+  padding: 12px 18px;
+  line-height: 1.5;
+}
+
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 26px;
+  }
+  h2 {
+    font-size: 16px;
+  }
+  h3 {
+    font-size: 15px;
+  }
+  .guide-info img {
+    height: 180px;
+  }
+}
+
+

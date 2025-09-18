@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  color: #fff;
+}
+
+.tour-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.tour-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.tour-card {
+  display: flex;
+  align-items: center;
+  gap: 40px; 
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+  background-color: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.tour-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.8);
+}
+
+.tour-card img {
+  width: 500px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.tour-content {
+  padding: 20px;
+  flex: 1; 
+}
+
+.tour-content h1 {
+  font-size: 2rem;
+  margin: 0 0 15px 0;
+  text-align: start;
+  color: #fff;
+}
+
+.tour-content h2 {
+  font-size: 1.2rem;
+  margin: 0 0 10px 0;
+  text-align: start;
+  color: #ccc;
+}
+
+.tour-content p {
+  font-size: 1.1rem;
+  color: #fff;
+  text-align: start;
+  margin: 0 0 15px 0;
+  font-weight: 500;
+}
+
+.button-container {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.button-container button {
+  background: linear-gradient(to right, #11998e, #38ef7d);
+  color: white;
+  border: none;
+  padding: 18px 40px;
+  border-radius: 30px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.button-container button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+}
+@media (max-width: 768px) {
+  .tour-card {
+    flex-direction: column; 
+    text-align: center;
+    gap: 20px;
+  }
+  .tour-card img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+  }
+  .tour-content {
+    padding: 10px 15px;
+  }
+  .tour-content h1 {
+    font-size: 1.5rem;
+  }
+  .tour-content h2 {
+    font-size: 1rem;
+  }
+  .tour-content p {
+    font-size: 0.95rem;
+  }
+  .button-container button {
+    font-size: 1rem;
+    padding: 14px 30px;
+  }
+}
+
+
